@@ -1,0 +1,10 @@
+2026-04-22 10:04:02,129 - INFO - Request: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001}
+2026-04-22 10:04:16,382 - INFO - Response: {}
+2026-04-22 10:04:38,267 - INFO - Request: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.001, 'price': 60000.0, 'timeInForce': 'GTC'}
+2026-04-22 10:04:41,178 - INFO - Response: {}
+2026-04-22 10:30:46,116 - INFO - Request: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001}
+2026-04-22 10:30:56,154 - INFO - Response: {}
+2026-04-22 10:31:32,127 - INFO - Request: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001}
+2026-04-22 10:31:33,129 - INFO - Response: {'orderId': 726889, 'symbol': 'BTCUSDT', 'status': 'FILLED', 'executedQty': 0.001, 'avgPrice': 'Market Price'}
+2026-04-22 10:31:37,838 - INFO - Request: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.001, 'price': 60000.0, 'timeInForce': 'GTC'}
+2026-04-22 10:31:38,839 - INFO - Response: {'orderId': 232319, 'symbol': 'BTCUSDT', 'status': 'NEW', 'executedQty': 0.001, 'avgPrice': 60000.0}
